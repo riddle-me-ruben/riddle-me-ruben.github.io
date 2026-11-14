@@ -46,6 +46,7 @@ export const NAV = [
     children: [
       { to: '/sprint-5/wireframes', label: 'Wireframes' },
       { to: '/sprint-5/prototype', label: 'Prototype' },
+      { to: '/sprint-5/crisis-response', label: 'Crisis Response' },
     ],
   },
 ]

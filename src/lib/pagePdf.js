@@ -53,6 +53,10 @@ const PAGE_META = {
     title: 'ShareTab Interactive Prototype',
     filename: 'sharetab-sprint-5-prototype',
   },
+  '/sprint-5/crisis-response': {
+    title: 'ShareTab Crisis Response Memo',
+    filename: 'sharetab-sprint-5-crisis-response',
+  },
 }
 
 const LETTER = {

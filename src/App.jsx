@@ -17,6 +17,7 @@ import ErrorBudgets from './pages/sprint4/ErrorBudgets.jsx'
 import Sketches from './pages/sprint4/Sketches.jsx'
 import Wireframes from './pages/sprint5/Wireframes.jsx'
 import Prototype from './pages/sprint5/Prototype.jsx'
+import CrisisResponse from './pages/sprint5/CrisisResponse.jsx'
 import NotFound from './pages/NotFound.jsx'
 
 export default function App() {
@@ -51,6 +52,7 @@ export default function App() {
             <Route path="/sprint-5" element={<Navigate to="/sprint-5/wireframes" replace />} />
             <Route path="/sprint-5/wireframes" element={<Wireframes />} />
             <Route path="/sprint-5/prototype" element={<Prototype />} />
+            <Route path="/sprint-5/crisis-response" element={<CrisisResponse />} />
             <Route path="/index.html" element={<Navigate to="/" replace />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
