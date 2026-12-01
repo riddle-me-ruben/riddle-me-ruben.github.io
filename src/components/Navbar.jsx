@@ -49,6 +49,7 @@ export const NAV = [
       { to: '/sprint-5/crisis-response', label: 'Crisis Response' },
     ],
   },
+  { to: '/presentations', label: 'Presentations' },
 ]
 
 export default function Navbar() {
