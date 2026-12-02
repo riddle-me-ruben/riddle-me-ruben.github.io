@@ -5,9 +5,9 @@ export default function Presentations() {
       controls
       playsInline
       preload="metadata"
-      aria-label="CS 5388 Sprint 4 presentation"
+      aria-label="CS 5388 Sprint 5 presentation"
     >
-      <source src="/presentations/cs-5388-s4.mp4" type="video/mp4" />
+      <source src="/presentations/sprint-5.mp4" type="video/mp4" />
     </video>
   )
 }
