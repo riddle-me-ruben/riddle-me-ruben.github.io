@@ -14,7 +14,7 @@ export default function Wireframes() {
       </header>
 
       <DocSection title="Wireframes">
-        <div className="grid grid-cols-2 items-start gap-4 lg:grid-cols-4">
+        <div className="flex flex-col items-center gap-10">
           {WIREFRAMES.map((wireframe) => (
             <figure key={wireframe.title} className="mx-auto w-full max-w-[240px]">
               <div className="overflow-hidden rounded-xl border border-ink-700 bg-white shadow-card">
